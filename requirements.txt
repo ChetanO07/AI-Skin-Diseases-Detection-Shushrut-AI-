@@ -1,0 +1,15 @@
+streamlit==1.50.0
+fastapi==0.120.1
+uvicorn==0.38.0
+python-dotenv==1.2.1
+pillow==11.3.0
+torch==2.9.0
+torchvision==0.24.0
+requests==2.32.5
+agno==2.2.3
+python-multipart==0.0.20
+timm==1.0.21
+google-genai==1.46.0
+groq
+ddgs==9.6.1
+pydantic==2.12.3
